@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="opspilot-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="#030712" />
+  <rect x="2" y="2" width="96" height="96" rx="22" stroke="url(#opspilot-grad)" stroke-width="4" stroke-opacity="0.6" />
+  <path d="M50 20 L62 42 L84 50 L62 58 L50 80 L38 58 L16 50 L38 42 Z" fill="url(#opspilot-grad)" />
+  <circle cx="50" cy="50" r="8" fill="#FFFFFF" />
+</svg>

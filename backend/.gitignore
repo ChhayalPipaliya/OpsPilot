@@ -1,0 +1,14 @@
+# Backend .gitignore
+node_modules/
+.env
+.env.test
+.env.local
+.env.production
+*.log
+logs/
+uploads/media/*
+!uploads/media/.gitkeep
+coverage/
+.DS_Store
+*.zip
+*.tar.gz
